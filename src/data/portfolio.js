@@ -34,10 +34,10 @@ export const portfolioItems = [
 ];
 
 export const companyInfo = {
-  name: "StudioEsso",
+  name: "STUDIO DOTE",
   tagline: "Navigating the Ocean of Inspiration",
   description:
-    "StudioEsso is a solo indie game and app development studio dedicated to turning imagination into reality.",
+    "STUDIO DOTE is a solo indie game and app development studio dedicated to turning imagination into reality.",
   email: "esso120194@gmail.com",
   socials: [{ label: "GitHub", url: "https://github.com/estotheso" }],
 };

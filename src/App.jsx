@@ -24,7 +24,7 @@ function App() {
       <nav className={`navbar ${scrolled ? "scrolled" : ""}`}>
         <div className="container nav-content">
           <div className="logo pixel-font">
-            <span className="anchor-icon">⚓</span> StudioEsso
+            <span className="anchor-icon">⚓</span> STUDIO DOTE
           </div>
 
           <button
